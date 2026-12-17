@@ -3,10 +3,10 @@ const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
 const icon = id => `<svg aria-hidden="true"><use href="#${id}"/></svg>`;
 const media = 'assets/addenda/';
-const titles = ['Обзор', 'HAVAL H9', 'LADA Granta Cross', 'Основание', 'Калькулятор'];
+const titles = ['Обзор', 'Основание', 'HAVAL H9', 'LADA Granta Cross', 'Калькулятор'];
 const docs = {
-  haval: {name:titles[1], number:'2026.24956', vendor:'КАН АВТО-2', old:3, add:1, unit:421313934, gross:514002999, spec:3, pages:7},
-  granta:{name:titles[2], number:'2026.24951', vendor:'ТЕНДЕР АВТО', old:11, add:5, unit:99975000, gross:121969500, spec:4, pages:7},
+  haval: {name:titles[2], number:'2026.24956', vendor:'КАН АВТО-2', old:3, add:1, unit:421313934, gross:514002999, spec:3, pages:7},
+  granta:{name:titles[3], number:'2026.24951', vendor:'ТЕНДЕР АВТО', old:11, add:5, unit:99975000, gross:121969500, spec:4, pages:7},
   memo:{name:'Служебная записка от 17.12.2026', pages:1}
 };
 const fmt = (v,places=2) => v.toLocaleString('ru-RU',{minimumFractionDigits:places,maximumFractionDigits:places});
